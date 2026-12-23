@@ -8,8 +8,10 @@ Generelle regler til AI-assistenter og kodeagenter uden for mit eget system. Byg
 |---|---|---|
 | `01-kort-profil.md` | ChatGPT, Claude.ai, Gemini, Perplexity | Kopiér boks 1 og 2 ind i felterne til personlige instruktioner. Begge er under 1.500 tegn |
 | `02-AGENTS.md` | Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode | Kopiér til den globale regelfil (`~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`, `~/.gemini/GEMINI.md`) eller roden af et repo |
-| `03-anti-ai-design.md` | Alt UI- og tekstarbejde | Brug som skill (læg den i `skills/anti-ai-design/SKILL.md`), som projektfil eller vedhæft den i et Claude/ChatGPT-projekt |
-| `palette_check.py` | Farvepaletter | `python3 palette_check.py "Navn: #hex #hex ..."`. Advarer om AI-standardpaletter og retninger, der ligner hinanden. Kræver kun Python 3 |
+| `03-anti-ai-design.md` | Alt UI- og tekstarbejde | Brug som skill (læg den i `skills/anti-ai-design/SKILL.md`, eller zip den og upload under Claude.ai > Indstillinger > Skills), som projektfil eller vedhæft den i et Claude/ChatGPT-projekt. Indeholder designproces, farveregler, typografi og review-gate |
+| `palette_make.py` | Nye farvepaletter | `python3 palette_make.py --hue 145 --rule split` eller `--random`. Bygger lys og mørk palet fra grundnuance og harmoniregel med kontrasttjek |
+| `palette_check.py` | Tjek af paletter | `python3 palette_check.py --register palette-register.md "Navn: #bg #surf #text #accent"`. Advarer om AI-standardpaletter, retninger der ligner hinanden og genbrug fra tidligere projekter |
+| `palette-register.md` | Dine godkendte paletter | Tilføj hver godkendt palet, så næste projekt ikke får samme look |
 | `04-STATUS-skabelon.md` | Lange og delegerede opgaver | Kopiér til `STATUS.md` i projektet og bed AI'en holde den opdateret |
 | `05-nye-erfaringer.md` | Baggrund | Nye generelle regler fra de seneste agent-samtaler |
 
