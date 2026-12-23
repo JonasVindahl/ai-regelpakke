@@ -29,6 +29,22 @@ Grundprincip: tegnene er tendenser, ikke beviser. Ret indholdet, ikke kun ordet.
 - **Liv med grund.** Mikrointeraktioner kun ved tilstandsskift eller for at lede til en handling. Systemfjedre eller én easing-kurve, under 250 ms ved tryk, respektér reduceret bevægelse.
 - **Kort menneskelig TLDR først** i lange tekniske svar og statusvisninger.
 
+## 2b. Farver: bryd standardpaletten
+
+Modeller ender på de samme paletter i alle chats og projekter, fordi de vælger det statistisk mest "smagfulde" svar. Et forbud flytter dem bare til næste standard. Kendte standarder:
+- mørk blågrå skifer (fx `#22272b`, `#2c333a`) med teal, petroleum eller grøn accent og rav/orange som andenfarve
+- beige/havregryn med terrakotta og salvie (anden-ordens-fælden)
+- lilla-blå gradient
+- "10 retninger", der er de samme 2 til 3 nuancer roteret, med nordiske materialenavne som Grafit, Skifer, Fjord, Salt og Granskov
+
+Regler:
+1. **Farven skal komme et sted fra.** Mulige kilder: produktets brand eller logo, en konkret reference (screenshot, foto, en app brugeren kan lide), domænets egen betydning, eller en navngiven palet fra en generator (Coolors, Huemint, Realtime Colors) med link. Skriv kilden ved hver palet. "Jeg valgte" er ikke en kilde.
+2. **Udled i OKLCH fra en bevidst valgt grundnuance.** Byg neutralrampen tonet mod grundnuancen og ikke mod standard-blågrå. Vælg accent med en navngiven harmoniregel (komplementær, split-komplementær, analog, triade, monokrom), og skriv hue-vinklerne.
+3. **Retninger skal være reelt forskellige.** Accentnuancerne skal ligge mindst 60 grader fra hinanden, og strategierne skal variere (lys mod mørk, mættet mod dæmpet, monokrom mod kontrast). Vis en tabel med L, C og hue.
+4. **Navngiv efter rolle og nuance**, fx "varm grå med koral", ikke poetiske navne, der skjuler at retningerne ligner hinanden.
+5. **Standardfælden kræver begrundelse.** Ender en palet alligevel i en af standarderne ovenfor, så skriv hvorfor netop den passer til produktet. Ellers vælg om.
+6. **Tjek mekanisk:** `python3 palette_check.py "Navn: #hex #hex ..." "Navn 2: ..."`. Scriptet viser OKLCH og advarer om standardfælderne og om retninger, der ligger for tæt på hinanden. Exitkode 1 betyder ret eller begrund.
+
 ## 3. Tekst: undgå AI-præg (T1 til T20)
 
 Gælder UI-tekst, mikrocopy, svar fra assistenter og dokumentation til mennesker, på dansk og engelsk.

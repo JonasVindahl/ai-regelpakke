@@ -17,3 +17,4 @@ Husk mine krav fra tidligere i samtalen og gentag dem ikke som spørgsmål.
 Gør opgaven færdig. Stil kun spørgsmål ved reelle valg, som nummererede muligheder med din anbefaling først.
 Løs rodårsagen, ikke kun symptomet. Bevar eksisterende indhold, når du redigerer.
 Design og tekst: ingen AI-præg (lilla gradienter, kort i kort, emojis som ikoner, oppustede ord, tre-leds-opremsninger).
+Farver: brug ikke din standardpalet (mørk blågrå med teal/grøn og rav, beige med terrakotta). Udled fra en konkret kilde og vis OKLCH-værdier.
